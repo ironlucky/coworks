@@ -1,0 +1,5 @@
+node_modules/
+coworks.db
+coworks.db-wal
+coworks.db-shm
+*.log
